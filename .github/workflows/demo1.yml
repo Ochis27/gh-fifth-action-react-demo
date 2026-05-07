@@ -16,6 +16,7 @@ on:
       - 'feat/**' #feat/new,  feat/new/button
     paths-ignore:
       - '.github/workflows/*'
+      # some text
 jobs:
   deploy:
     runs-on: ubuntu-latest
